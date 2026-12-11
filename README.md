@@ -1,22 +1,24 @@
 <div align="center">
 
-# Preet Parekh
+# Hey, I'm Preet 👋
 
-**Cybersecurity graduate · CompTIA Security+ · Web app security & VAPT**
+**I break things to learn how they work, then build things that catch people breaking them.**
 
 <a href="https://aex0tic.github.io/"><img src="https://img.shields.io/badge/Website-aex0tic.github.io-555?style=flat-square&logo=githubpages&logoColor=white" alt="Website"></a>
 <a href="https://linkedin.com/in/pparekh2004"><img src="https://img.shields.io/badge/LinkedIn-pparekh2004-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://tryhackme.com/p/aex0tic"><img src="https://img.shields.io/badge/TryHackMe-aex0tic-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
 <a href="mailto:prkhprt001@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://gitarena.dev/u/AEX0TIC"><img src="https://gitarena.dev/api/badge/AEX0TIC/pill?timeframe=total&theme=dark&color=green" alt="GitArena rank" height="20"></a>
 
 </div>
 
-### About
+### whoami
 
-- 🛡️ SOC triage, attacker-behaviour analysis and honeypot-based intrusion detection
-- 📄 IEEE ICSCSA 2026 paper on cross-layer IoT intrusion detection
-- 🎯 Moving from SOC into offensive security: Notes on [my blog](https://aex0tic.github.io/)
-- 💼 Open to **Any CyberSecurity** roles
+- 🍯 I set up honeypots, let attackers in, and train ML models to spot what they're up to
+- 🔴 Switched sides lately: from watching alerts in a SOC to poking at web apps myself
+- 📄 Got a paper into IEEE ICSCSA 2026 on catching IoT intrusions
+- ✍️ Writing up what I learn on [my blog](https://aex0tic.github.io/)
+- 💼 Up for any cybersecurity role, so hit me up
 - 📍 Bengaluru, India
 
 ### Tech
