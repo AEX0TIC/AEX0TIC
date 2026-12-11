@@ -84,6 +84,10 @@
   <a href="https://gitarena.dev/u/AEX0TIC"><img src="https://gitarena.dev/api/badge/AEX0TIC/streak?theme=dark&color=green" height="150" alt="GitArena streak"></a>
 </p>
 
+<!-- TryHackMe stats: update by hand from https://tryhackme.com/p/aex0tic -->
 <p align="center">
-  <a href="https://tryhackme.com/p/aex0tic"><img src="https://tryhackme-badges.s3.amazonaws.com/aex0tic.png" alt="TryHackMe profile badge"></a>
+  <a href="https://tryhackme.com/p/aex0tic"><img src="https://img.shields.io/badge/TryHackMe-Top%209%25-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe: Top 9%"></a>
+  <a href="https://tryhackme.com/p/aex0tic"><img src="https://img.shields.io/badge/Highest%20streak-45%20days-212C42?style=flat-square" alt="Highest streak: 45 days"></a>
+  <a href="https://tryhackme.com/p/aex0tic"><img src="https://img.shields.io/badge/League-Bronze-CD7F32?style=flat-square" alt="League: Bronze"></a>
+  <a href="https://tryhackme.com/p/aex0tic"><img src="https://img.shields.io/badge/Path-SOC%20Level%201%20(in%20progress)-1F6FEB?style=flat-square" alt="Path: SOC Level 1 in progress"></a>
 </p>
