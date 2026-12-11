@@ -1,0 +1,44 @@
+name: Update README
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: true
+
+jobs:
+  latest-work:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh "Recently active"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          LIMIT: "4"
+          # Keep in sync with the "Featured projects" table in README.md
+          EXCLUDE: "Ronin-bar,iot-honeypot-ml,Net-Analyze,Scan-on-GO"
+        run: python3 .github/scripts/latest_work.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh latest work"
+          git push
