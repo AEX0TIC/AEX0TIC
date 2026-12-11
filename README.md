@@ -83,3 +83,7 @@
   <a href="https://gitarena.dev/u/AEX0TIC"><img src="https://gitarena.dev/api/badge/AEX0TIC?timeframe=total&theme=dark&color=green" height="150" alt="GitArena stats"></a>
   <a href="https://gitarena.dev/u/AEX0TIC"><img src="https://gitarena.dev/api/badge/AEX0TIC/streak?theme=dark&color=green" height="150" alt="GitArena streak"></a>
 </p>
+
+<p align="center">
+  <a href="https://tryhackme.com/p/aex0tic"><img src="https://tryhackme-badges.s3.amazonaws.com/aex0tic.png" alt="TryHackMe profile badge"></a>
+</p>
