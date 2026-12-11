@@ -14,12 +14,17 @@
 
 ### whoami
 
-- 🍯 I set up honeypots, let attackers in, and train ML models to spot what they're up to
-- 🔴 Switched sides lately: from watching alerts in a SOC to poking at web apps myself
-- 📄 Got a paper into IEEE ICSCSA 2026 on catching IoT intrusions
-- ✍️ Writing up what I learn on [my blog](https://aex0tic.github.io/)
-- 💼 Up for any cybersecurity role, so hit me up
-- 📍 Bengaluru, India
+```yaml
+name: Preet
+from: Bengaluru, India
+thing: luring hackers into honeypots, then teaching ML to snitch on them 🍯
+side_quest: switching teams 🔴 learning to break web apps myself
+grinding: TryHackMe (SOC Level 1 in progress)
+flex: got an IEEE paper out of catching IoT intruders 📄
+open_to: any cybersecurity gig, hit me up 👋
+```
+
+📝 I write down what I break on [my blog](https://aex0tic.github.io/).
 
 ### Tech
 
@@ -27,7 +32,7 @@
   <img src="https://skillicons.dev/icons?i=kali,linux,bash,python,rust,go,cpp,js,react,solidity,docker,git,sklearn,tensorflow&perline=14&theme=dark" alt="Tech stack">
 </p>
 
-<sub>Also: Burp Suite · Nmap · Wireshark · Splunk · NIST incident response</sub>
+<sub>Also messing around with: Burp Suite · Nmap · Wireshark · Splunk</sub>
 
 ### Featured projects
 
