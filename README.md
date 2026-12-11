@@ -15,8 +15,8 @@
 
 - 🛡️ SOC triage, attacker-behaviour analysis and honeypot-based intrusion detection
 - 📄 IEEE ICSCSA 2026 paper on cross-layer IoT intrusion detection
-- 🎯 Moving from SOC into offensive security: VAPT practice through PortSwigger labs, notes on [my blog](https://aex0tic.github.io/)
-- 💼 Open to **Security Analyst** roles
+- 🎯 Moving from SOC into offensive security: Notes on [my blog](https://aex0tic.github.io/)
+- 💼 Open to **Any CyberSecurity** roles
 - 📍 Bengaluru, India
 
 ### Tech
