@@ -87,6 +87,7 @@ open_to: any cybersecurity gig, hit me up 👋
 <p align="center">
   <a href="https://gitarena.dev/u/AEX0TIC"><img src="https://gitarena.dev/api/badge/AEX0TIC?timeframe=total&theme=dark&color=green" height="150" alt="GitArena stats"></a>
   <a href="https://gitarena.dev/u/AEX0TIC"><img src="https://gitarena.dev/api/badge/AEX0TIC/streak?theme=dark&color=green" height="150" alt="GitArena streak"></a>
+   <a href="https://gitarena.dev/u/AEX0TIC">[GitArena Contributions](https://gitarena.dev/api/badge/AEX0TIC/graph?theme=light&color=purple)
 </p>
 
 
