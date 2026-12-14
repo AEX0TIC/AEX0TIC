@@ -15,11 +15,11 @@
 ### whoami
 
 ```yaml
-name: Preet
+name: Preet Parekh 
 from: Bengaluru, India
-thing: luring hackers into honeypots, then teaching ML to snitch on them 🍯
+thing: learning the hacking and desigining of softwares with self development 🍯
 side_quest: switching teams 🔴 learning to break web apps myself
-grinding: TryHackMe (SOC Level 1 in progress)
+grinding: For my own startup ideas, TryHackme
 flex: got an IEEE paper out of catching IoT intruders 📄
 open_to: any cybersecurity gig, hit me up 👋
 ```
