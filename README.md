@@ -66,10 +66,10 @@ open_to: any cybersecurity gig, hit me up 👋
 ### Recently active
 
 <!-- LATEST-WORK:START -->
+- **[GO-WALL](https://github.com/AEX0TIC/GO-WALL)**
 - **[neetcode-submissions](https://github.com/AEX0TIC/neetcode-submissions)**: My NeetCode.io problem submissions · `Python`
 - **[aex0tic.github.io](https://github.com/AEX0TIC/aex0tic.github.io)** · `Shell`
 - **[healthchain-demo](https://github.com/AEX0TIC/healthchain-demo)** · `JavaScript`
-- **[DAO-Voting-System](https://github.com/AEX0TIC/DAO-Voting-System)**: A DAO based voting system that allows transparent voting and reduces scam · `Cadence`
 <!-- LATEST-WORK:END -->
 
 <sub>Updated daily from my public repositories.</sub>
