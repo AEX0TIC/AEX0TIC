@@ -66,10 +66,10 @@ open_to: any cybersecurity gig, hit me up 👋
 ### Recently active
 
 <!-- LATEST-WORK:START -->
+- **[aex0tic.github.io](https://github.com/AEX0TIC/aex0tic.github.io)** · `Shell`
+- **[THM-AoC-SideQuest---Silent-Night](https://github.com/AEX0TIC/THM-AoC-SideQuest---Silent-Night)**
 - **[kavach](https://github.com/AEX0TIC/kavach)** · `Python`
 - **[GO-WALL](https://github.com/AEX0TIC/GO-WALL)**
-- **[neetcode-submissions](https://github.com/AEX0TIC/neetcode-submissions)**: My NeetCode.io problem submissions · `Python`
-- **[aex0tic.github.io](https://github.com/AEX0TIC/aex0tic.github.io)** · `Shell`
 <!-- LATEST-WORK:END -->
 
 <sub>Updated daily from my public repositories.</sub>
